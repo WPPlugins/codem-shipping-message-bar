@@ -1,0 +1,722 @@
+# Copyright (C) 2026 Codem
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Codem Shipping Message Bar 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/codem-shipping-message-bar\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-25T06:46:22+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: codem-shipping-message-bar\n"
+
+#. Plugin Name of the plugin
+#: codem-shipping-message-bar.php
+msgid "Codem Shipping Message Bar"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: codem-shipping-message-bar.php
+msgid "https://www.codem.com/"
+msgstr ""
+
+#. Description of the plugin
+#: codem-shipping-message-bar.php
+msgid "A WooCommerce bar that shows shoppers how close they are to free shipping, including a second reward, country rules, and page rules."
+msgstr ""
+
+#. Author of the plugin
+#: codem-shipping-message-bar.php
+msgid "Codem"
+msgstr ""
+
+#: includes/class-codem-fsb-admin.php:44
+#: includes/class-codem-fsb-admin.php:45
+#: includes/class-codem-fsb-post-type.php:37
+#: includes/views/list-bars.php:26
+msgid "Codem Shipping Message Bar"
+msgstr ""
+
+#: includes/class-codem-fsb-admin.php:62
+msgid "Settings"
+msgstr ""
+
+#: includes/class-codem-fsb-admin.php:130
+msgid "Choose a background image"
+msgstr ""
+
+#: includes/class-codem-fsb-admin.php:131
+msgid "Use this image"
+msgstr ""
+
+#: includes/class-codem-fsb-admin.php:403
+msgid "You do not have permission to manage shipping message bars."
+msgstr ""
+
+#: includes/class-codem-fsb-admin.php:451
+#: includes/class-codem-fsb-bar.php:323
+#: includes/class-codem-fsb-bar.php:369
+msgid "That bar could not be found."
+msgstr ""
+
+#. translators: {goal} is a placeholder. Do not translate the text inside braces.
+#: includes/class-codem-fsb-bar.php:32
+msgid "Free shipping for orders above {goal}"
+msgstr ""
+
+#. translators: {remaining} is a placeholder. Do not translate the text inside braces.
+#: includes/class-codem-fsb-bar.php:34
+msgid "Only {remaining} away from free shipping"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:35
+msgid "Congratulations, you got free shipping"
+msgstr ""
+
+#. translators: {remaining} is a placeholder. Do not translate the text inside braces.
+#: includes/class-codem-fsb-bar.php:37
+msgid "You unlocked the first shipping reward. Only {remaining} away from the next one"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:38
+msgid "Congratulations, you unlocked both shipping rewards"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:72
+msgid "System UI"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:76
+msgid "Arial"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:80
+msgid "Georgia"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:84
+msgid "Trebuchet MS"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:88
+msgid "Verdana"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:92
+msgid "Tahoma"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:96
+msgid "Palatino"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:100
+msgid "Courier New"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:114
+msgid "Festive"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:118
+msgid "Snow"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:122
+msgid "Stars"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:126
+msgid "Summer"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:130
+msgid "Confetti"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:227
+msgid "(no name)"
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:269
+msgid "Enter a name for the bar."
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:273
+msgid "The secondary goal must be higher than the free shipping goal."
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:277
+msgid "Choose at least one country, or show the bar in all countries."
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:281
+msgid "Enter at least one customer tag, or show the bar to all customers."
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:285
+msgid "This bar would never display. It is limited to the home page and also excludes the home page."
+msgstr ""
+
+#: includes/class-codem-fsb-bar.php:372
+msgid "(copy)"
+msgstr ""
+
+#: includes/class-codem-fsb-customer.php:89
+#: includes/class-codem-fsb-privacy.php:35
+#: includes/class-codem-fsb-privacy.php:50
+#: includes/class-codem-fsb-privacy.php:90
+#: blocks/shipping-message-bar/edit.js:40
+msgid "Shipping message bar"
+msgstr ""
+
+#: includes/class-codem-fsb-customer.php:93
+#: includes/class-codem-fsb-privacy.php:75
+#: includes/views/edit-bar.php:262
+msgid "Customer tags"
+msgstr ""
+
+#: includes/class-codem-fsb-customer.php:98
+msgid "Comma-separated tags. A bar that targets customer tags is shown only when a logged-in customer has a matching tag. Guests never match. Tags do not change shipping rates."
+msgstr ""
+
+#: includes/class-codem-fsb-frontend.php:201
+msgid "Publish a shipping message bar and set its position to Manual, or choose a bar in the block settings."
+msgstr ""
+
+#: includes/class-codem-fsb-frontend.php:220
+msgid "The shipping message bar could not be refreshed."
+msgstr ""
+
+#: includes/class-codem-fsb-plugin.php:50
+msgid "Codem Shipping Message Bar needs WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/class-codem-fsb-post-type.php:36
+msgid "Shipping Message Bars"
+msgstr ""
+
+#: includes/class-codem-fsb-privacy.php:82
+#: includes/views/list-bars.php:162
+msgid "Preview country"
+msgstr ""
+
+#: includes/class-codem-fsb-renderer.php:171
+msgid "Free shipping progress"
+msgstr ""
+
+#: includes/class-codem-fsb-renderer.php:180
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/views/edit-bar.php:34
+msgid "Edit shipping message bar"
+msgstr ""
+
+#: includes/views/edit-bar.php:34
+msgid "Add shipping message bar"
+msgstr ""
+
+#: includes/views/edit-bar.php:35
+msgid "All bars"
+msgstr ""
+
+#: includes/views/edit-bar.php:38
+msgid "Bar saved."
+msgstr ""
+
+#: includes/views/edit-bar.php:57
+msgid "Content configuration"
+msgstr ""
+
+#: includes/views/edit-bar.php:60
+msgid "Name of the bar"
+msgstr ""
+
+#: includes/views/edit-bar.php:62
+msgid "Used to identify the bar in this screen. Shoppers do not see it."
+msgstr ""
+
+#: includes/views/edit-bar.php:66
+msgid "Free shipping goal"
+msgstr ""
+
+#: includes/views/edit-bar.php:68
+msgid "Minimum order amount for the first reward. Use 0 when no minimum is required."
+msgstr ""
+
+#: includes/views/edit-bar.php:74
+msgid "Secondary goal"
+msgstr ""
+
+#: includes/views/edit-bar.php:76
+msgid "Use a second amount for a better reward."
+msgstr ""
+
+#: includes/views/edit-bar.php:80
+msgid "Secondary goal amount"
+msgstr ""
+
+#: includes/views/edit-bar.php:85
+msgid "Goal initial state message"
+msgstr ""
+
+#. translators: {goal} is a placeholder. Do not translate the text inside braces.
+#: includes/views/edit-bar.php:88
+msgid "Shown when the cart is empty. Example: Free shipping for orders above {goal}"
+msgstr ""
+
+#: includes/views/edit-bar.php:92
+msgid "Goal in progress message"
+msgstr ""
+
+#. translators: {remaining} and {goal} are placeholders. Do not translate the text inside braces.
+#: includes/views/edit-bar.php:95
+msgid "Shown while the cart is below the goal. {remaining} is the goal minus the cart total. Example: Only {remaining} away from free shipping"
+msgstr ""
+
+#: includes/views/edit-bar.php:99
+msgid "Goal achieved message"
+msgstr ""
+
+#: includes/views/edit-bar.php:101
+msgid "Shown when the cart reaches the free shipping goal. Example: Congratulations, you got free shipping"
+msgstr ""
+
+#: includes/views/edit-bar.php:105
+msgid "Secondary goal in progress message"
+msgstr ""
+
+#. translators: {remaining} and {goal} are placeholders. Do not translate the text inside braces.
+#: includes/views/edit-bar.php:108
+msgid "Shown after the first goal is reached and before the second. Here {remaining} and {goal} use the secondary goal."
+msgstr ""
+
+#: includes/views/edit-bar.php:112
+msgid "Secondary goal achieved message"
+msgstr ""
+
+#. translators: The braced words are placeholders. Do not translate the text inside braces.
+#: includes/views/edit-bar.php:118
+msgid "You can also use {cart_total}, {primary_goal}, {secondary_goal}, {primary_remaining}, and {secondary_remaining}. Messages are plain text."
+msgstr ""
+
+#: includes/views/edit-bar.php:122
+msgid "Link to the bar"
+msgstr ""
+
+#: includes/views/edit-bar.php:124
+msgid "Optional. The bar becomes a link. Leave it empty for a bar that is not clickable."
+msgstr ""
+
+#: includes/views/edit-bar.php:130
+msgid "Open the link in a new tab"
+msgstr ""
+
+#: includes/views/edit-bar.php:135
+msgid "Display position"
+msgstr ""
+
+#: includes/views/edit-bar.php:136
+msgid "Top bar"
+msgstr ""
+
+#: includes/views/edit-bar.php:137
+msgid "Bottom bar"
+msgstr ""
+
+#: includes/views/edit-bar.php:138
+msgid "Manual placement"
+msgstr ""
+
+#: includes/views/edit-bar.php:140
+msgid "Manual placement is not added to the page for you. Use the Shipping Message Bar block, the shortcode, or the template function."
+msgstr ""
+
+#: includes/views/edit-bar.php:152
+#: includes/views/list-bars.php:57
+msgid "Priority"
+msgstr ""
+
+#: includes/views/edit-bar.php:154
+msgid "When more than one bar matches, the lowest number is shown."
+msgstr ""
+
+#: includes/views/edit-bar.php:159
+msgid "Currency configuration"
+msgstr ""
+
+#: includes/views/edit-bar.php:160
+msgid "The goal is compared with the WooCommerce cart total. These settings change how the amount is written. Create a separate bar for each country when the currency changes."
+msgstr ""
+
+#: includes/views/edit-bar.php:162
+msgid "Currency"
+msgstr ""
+
+#: includes/views/edit-bar.php:170
+msgid "Currency symbol"
+msgstr ""
+
+#: includes/views/edit-bar.php:171
+msgid "Symbol, such as"
+msgstr ""
+
+#: includes/views/edit-bar.php:172
+msgid "Currency code, such as"
+msgstr ""
+
+#: includes/views/edit-bar.php:175
+msgid "Currency symbol position"
+msgstr ""
+
+#: includes/views/edit-bar.php:176
+msgid "Before the amount"
+msgstr ""
+
+#: includes/views/edit-bar.php:177
+msgid "After the amount"
+msgstr ""
+
+#: includes/views/edit-bar.php:182
+msgid "Style configuration"
+msgstr ""
+
+#: includes/views/edit-bar.php:185
+msgid "Background color"
+msgstr ""
+
+#: includes/views/edit-bar.php:187
+msgid "Background color hex"
+msgstr ""
+
+#: includes/views/edit-bar.php:191
+msgid "Text color"
+msgstr ""
+
+#: includes/views/edit-bar.php:193
+msgid "Text color hex"
+msgstr ""
+
+#: includes/views/edit-bar.php:198
+msgid "Background images"
+msgstr ""
+
+#: includes/views/edit-bar.php:199
+msgid "No image"
+msgstr ""
+
+#: includes/views/edit-bar.php:200
+msgid "Pre-defined image"
+msgstr ""
+
+#: includes/views/edit-bar.php:201
+msgid "Image from the media library"
+msgstr ""
+
+#: includes/views/edit-bar.php:216
+msgid "Choose image"
+msgstr ""
+
+#: includes/views/edit-bar.php:217
+msgid "Remove image"
+msgstr ""
+
+#: includes/views/edit-bar.php:222
+msgid "Font"
+msgstr ""
+
+#: includes/views/edit-bar.php:228
+msgid "Only these fonts can be used. They are already on the visitor’s device, so the bar does not load a font from another site."
+msgstr ""
+
+#: includes/views/edit-bar.php:232
+msgid "Font size"
+msgstr ""
+
+#: includes/views/edit-bar.php:234
+msgid "Pixels. The bar stays readable on desktop, tablet, and mobile."
+msgstr ""
+
+#: includes/views/edit-bar.php:239
+msgid "Targeting configuration"
+msgstr ""
+
+#: includes/views/edit-bar.php:240
+msgid "These rules decide where the bar is shown. If a shopper does not match, the bar stays hidden. Shipping rates and discounts are left to WooCommerce."
+msgstr ""
+
+#: includes/views/edit-bar.php:243
+msgid "Display on page"
+msgstr ""
+
+#: includes/views/edit-bar.php:244
+#: includes/views/list-bars.php:19
+msgid "All pages"
+msgstr ""
+
+#: includes/views/edit-bar.php:245
+msgid "Only the home page"
+msgstr ""
+
+#: includes/views/edit-bar.php:246
+msgid "Shop and collection pages"
+msgstr ""
+
+#: includes/views/edit-bar.php:247
+#: includes/views/list-bars.php:22
+msgid "Product pages"
+msgstr ""
+
+#: includes/views/edit-bar.php:251
+msgid "Exclude page"
+msgstr ""
+
+#: includes/views/edit-bar.php:252
+msgid "Do not exclude any page"
+msgstr ""
+
+#: includes/views/edit-bar.php:253
+#: includes/views/list-bars.php:20
+msgid "Home page"
+msgstr ""
+
+#: includes/views/edit-bar.php:257
+msgid "Customer targeting"
+msgstr ""
+
+#: includes/views/edit-bar.php:258
+msgid "All customers"
+msgstr ""
+
+#: includes/views/edit-bar.php:259
+msgid "Customers with a matching tag"
+msgstr ""
+
+#: includes/views/edit-bar.php:265
+msgid "Enter tags separated by commas. Add the same tags on a user’s profile, under Shipping message bar. Guests do not match, so they do not see the bar."
+msgstr ""
+
+#: includes/views/edit-bar.php:270
+#: includes/views/list-bars.php:54
+msgid "Countries"
+msgstr ""
+
+#: includes/views/edit-bar.php:271
+#: includes/views/list-bars.php:107
+msgid "All countries"
+msgstr ""
+
+#: includes/views/edit-bar.php:272
+msgid "Specific countries"
+msgstr ""
+
+#: includes/views/edit-bar.php:275
+#: includes/views/edit-bar.php:276
+msgid "Filter countries"
+msgstr ""
+
+#: includes/views/edit-bar.php:278
+msgid "Selected countries"
+msgstr ""
+
+#: includes/views/edit-bar.php:284
+msgid "Hold Command or Ctrl to select more than one country. A visitor with an unknown country only matches bars set to all countries."
+msgstr ""
+
+#: includes/views/edit-bar.php:290
+msgid "Save and publish"
+msgstr ""
+
+#: includes/views/edit-bar.php:291
+msgid "Save as draft"
+msgstr ""
+
+#: includes/views/edit-bar.php:297
+msgid "Preview"
+msgstr ""
+
+#: includes/views/edit-bar.php:298
+msgid "Three stages, using a sample cart. The store uses the real cart total."
+msgstr ""
+
+#: includes/views/edit-bar.php:300
+msgid "Goal initial state"
+msgstr ""
+
+#: includes/views/edit-bar.php:306
+msgid "Goal in progress"
+msgstr ""
+
+#: includes/views/edit-bar.php:312
+msgid "Goal achieved"
+msgstr ""
+
+#: includes/views/edit-bar.php:319
+msgid "Secondary goal in progress"
+msgstr ""
+
+#: includes/views/edit-bar.php:325
+msgid "Secondary goal achieved"
+msgstr ""
+
+#: includes/views/list-bars.php:13
+msgid "Top"
+msgstr ""
+
+#: includes/views/list-bars.php:14
+msgid "Bottom"
+msgstr ""
+
+#: includes/views/list-bars.php:15
+msgid "Manual"
+msgstr ""
+
+#: includes/views/list-bars.php:21
+msgid "Shop and collections"
+msgstr ""
+
+#: includes/views/list-bars.php:27
+msgid "Add bar"
+msgstr ""
+
+#: includes/views/list-bars.php:31
+msgid "All"
+msgstr ""
+
+#: includes/views/list-bars.php:32
+#: includes/views/list-bars.php:131
+msgid "Trash"
+msgstr ""
+
+#: includes/views/list-bars.php:37
+msgid "Bar moved to the trash."
+msgstr ""
+
+#: includes/views/list-bars.php:40
+msgid "Bar restored as a draft."
+msgstr ""
+
+#: includes/views/list-bars.php:43
+msgid "Country preview updated. It applies only to your account."
+msgstr ""
+
+#: includes/views/list-bars.php:46
+msgid "Create one bar for each country or audience. When more than one bar matches a visitor, the lowest priority number is used."
+msgstr ""
+
+#: includes/views/list-bars.php:51
+msgid "Name"
+msgstr ""
+
+#: includes/views/list-bars.php:52
+msgid "Status"
+msgstr ""
+
+#: includes/views/list-bars.php:53
+msgid "Goal"
+msgstr ""
+
+#: includes/views/list-bars.php:55
+msgid "Pages"
+msgstr ""
+
+#: includes/views/list-bars.php:56
+msgid "Position"
+msgstr ""
+
+#: includes/views/list-bars.php:63
+msgid "No bars yet."
+msgstr ""
+
+#: includes/views/list-bars.php:113
+msgid "No country selected"
+msgstr ""
+
+#. translators: %s: bar name
+#: includes/views/list-bars.php:117
+#, php-format
+msgid "Trash the bar \"%s\"?"
+msgstr ""
+
+#: includes/views/list-bars.php:127
+msgid "Restore"
+msgstr ""
+
+#: includes/views/list-bars.php:129
+msgid "Edit"
+msgstr ""
+
+#: includes/views/list-bars.php:130
+msgid "Duplicate"
+msgstr ""
+
+#: includes/views/list-bars.php:135
+msgid "Published"
+msgstr ""
+
+#: includes/views/list-bars.php:135
+msgid "Draft"
+msgstr ""
+
+#: includes/views/list-bars.php:158
+msgid "Preview the store as a country"
+msgstr ""
+
+#: includes/views/list-bars.php:160
+msgid "This changes which bar you see while you are logged in as a shop manager. Customers are not affected. Leave it on \"Real visitor country\" when you are done testing."
+msgstr ""
+
+#: includes/views/list-bars.php:164
+msgid "Real visitor country"
+msgstr ""
+
+#: includes/views/list-bars.php:169
+msgid "Save country preview"
+msgstr ""
+
+#: includes/views/list-bars.php:171
+msgid "Country matching uses the country WooCommerce already knows. Set WooCommerce, Settings, General, Default customer location to Geolocate, or use a host that sends a country header. This plugin does not call a geolocation service. If the country cannot be determined, only bars set to all countries match."
+msgstr ""
+
+#: blocks/shipping-message-bar/edit.js:15
+msgid "First matching manual bar"
+msgstr ""
+
+#: blocks/shipping-message-bar/edit.js:36
+msgid "Bar"
+msgstr ""
+
+#: blocks/shipping-message-bar/edit.js:43
+msgid "Visitors see the bar only when its country, customer, and page rules match. Set the bar position to Manual if it should not also be fixed to the screen."
+msgstr ""
+
+#: blocks/shipping-message-bar/block.json
+msgctxt "block title"
+msgid "Shipping Message Bar"
+msgstr ""
+
+#: blocks/shipping-message-bar/block.json
+msgctxt "block description"
+msgid "Place a Codem shipping message bar in a page or template."
+msgstr ""
+
+#: blocks/shipping-message-bar/block.json
+msgctxt "block keyword"
+msgid "shipping"
+msgstr ""
+
+#: blocks/shipping-message-bar/block.json
+msgctxt "block keyword"
+msgid "cart"
+msgstr ""
+
+#: blocks/shipping-message-bar/block.json
+msgctxt "block keyword"
+msgid "woocommerce"
+msgstr ""

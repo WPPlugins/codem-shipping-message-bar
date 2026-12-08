@@ -1,0 +1,29 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "codem/shipping-message-bar",
+    "version": "1.0.0",
+    "title": "Shipping Message Bar",
+    "category": "widgets",
+    "icon": "megaphone",
+    "description": "Place a Codem shipping message bar in a page or template.",
+    "keywords": [
+        "shipping",
+        "cart",
+        "woocommerce"
+    ],
+    "textdomain": "codem-shipping-message-bar",
+    "attributes": {
+        "barId": {
+            "type": "number",
+            "default": 0
+        }
+    },
+    "supports": {
+        "html": false,
+        "multiple": true,
+        "reusable": false
+    },
+    "editorScript": "file:./edit.js",
+    "editorStyle": "file:../../assets/css/frontend.css"
+}

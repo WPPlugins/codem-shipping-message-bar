@@ -1,0 +1,169 @@
+.codem-fsb-bar {
+	display: block;
+	z-index: 99990; /* Stay above theme headers. A sticky header uses codem_fsb_offset_selector. */
+	box-sizing: border-box;
+	width: 100%;
+	margin: 0;
+	padding: 10px 16px 12px;
+	line-height: 1.4;
+	text-align: center;
+	text-decoration: none;
+}
+
+.codem-fsb-bar--top {
+	position: fixed;
+	top: var(--codem-fsb-sticky-offset, 0px);
+	right: 0;
+	left: 0;
+}
+
+.codem-fsb-bar--bottom {
+	position: fixed;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	padding-bottom: calc(12px + env(safe-area-inset-bottom));
+}
+
+.codem-fsb-bar--embed,
+.codem-fsb-bar--preview {
+	position: relative;
+	top: auto;
+	right: auto;
+	bottom: auto;
+	left: auto;
+}
+
+body.admin-bar .codem-fsb-bar--top {
+	top: var(--codem-fsb-sticky-offset, var(--codem-fsb-admin-offset, 32px));
+}
+
+.codem-fsb-bar:focus-visible {
+	outline: 2px solid currentcolor;
+	outline-offset: 2px;
+}
+
+/* Fallback until the script measures the bar. The measured offset replaces these values. */
+body:has(.codem-fsb-bar--top) {
+	padding-top: 4.5rem;
+}
+
+body:has(.codem-fsb-bar--bottom) {
+	padding-bottom: 4.5rem;
+}
+
+body.codem-fsb-offset-top {
+	padding-top: var(--codem-fsb-offset-top, 4.5rem);
+	scroll-padding-top: var(--codem-fsb-offset-top, 4.5rem);
+}
+
+body.codem-fsb-offset-bottom {
+	padding-bottom: var(--codem-fsb-offset-bottom, 4.5rem);
+	scroll-padding-bottom: var(--codem-fsb-offset-bottom, 4.5rem);
+}
+
+.codem-fsb-screen-reader {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	border: 0;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+}
+
+.codem-fsb-bar__message {
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+.codem-fsb-bar--image .codem-fsb-bar__message {
+	text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+.codem-fsb-bar__track {
+	display: block;
+	max-width: 280px;
+	height: 4px;
+	margin: 8px auto 0;
+	overflow: hidden;
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.28);
+}
+
+.codem-fsb-bar__fill {
+	display: block;
+	height: 100%;
+	border-radius: inherit;
+	background: currentcolor;
+}
+
+/* Font stacks live in these classes. PHP stores only the key and the admin label. */
+.codem-fsb-font-system {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.codem-fsb-font-arial {
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+.codem-fsb-font-georgia {
+	font-family: Georgia, "Times New Roman", serif;
+}
+
+.codem-fsb-font-trebuchet {
+	font-family: "Trebuchet MS", Helvetica, sans-serif;
+}
+
+.codem-fsb-font-verdana {
+	font-family: Verdana, Geneva, sans-serif;
+}
+
+.codem-fsb-font-tahoma {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+
+.codem-fsb-font-palatino {
+	font-family: Palatino, "Palatino Linotype", "Book Antiqua", serif;
+}
+
+.codem-fsb-font-courier {
+	font-family: "Courier New", Courier, monospace;
+}
+
+.codem-fsb-editor-placeholder {
+	padding: 12px 16px;
+	border: 1px dashed #1e3a5f;
+	background: #f6f7f7;
+	color: #1d2327;
+}
+
+/* 782px already covers screens under 600px. The rule below states the 600px offset directly. The WordPress admin bar is 46px tall from 783px down. */
+@media (max-width: 782px) {
+	body.admin-bar .codem-fsb-bar--top {
+		top: var(--codem-fsb-sticky-offset, var(--codem-fsb-admin-offset-mobile, 46px));
+	}
+
+	.codem-fsb-bar {
+		padding: 8px 12px 10px;
+	}
+
+	.codem-fsb-bar__message {
+		font-size: 0.92em;
+	}
+}
+
+@media (max-width: 600px) {
+	body.admin-bar .codem-fsb-bar--top {
+		top: var(--codem-fsb-sticky-offset, var(--codem-fsb-admin-offset-mobile, 46px));
+	}
+}
+
+@media print {
+	.codem-fsb-bar--top,
+	.codem-fsb-bar--bottom {
+		display: none;
+	}
+}

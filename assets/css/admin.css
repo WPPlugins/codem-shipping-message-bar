@@ -1,0 +1,203 @@
+#codem-fsb-form [hidden] {
+	/* The hidden attribute must win over the panel rules that display labels and sections. */
+	display: none !important;
+}
+
+.codem-fsb-editor {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 340px;
+	align-items: start;
+	max-width: 1180px;
+	gap: 20px;
+}
+
+.codem-fsb-panel {
+	min-inline-size: 0;
+	margin: 0 0 20px;
+	padding: 6px 22px 8px;
+	border: 1px solid #c3c4c7;
+	background: #fff;
+}
+
+.codem-fsb-panel > legend {
+	padding: 0 8px;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.codem-fsb-panel > p,
+.codem-fsb-panel > fieldset,
+.codem-fsb-panel > .codem-fsb-presets,
+.codem-fsb-panel > .codem-fsb-upload {
+	margin: 18px 0;
+}
+
+.codem-fsb-panel > p > label:not(.screen-reader-text) {
+	display: block;
+	margin: 0 0 6px;
+}
+
+.codem-fsb-panel > p > br,
+.codem-fsb-panel fieldset > br {
+	display: none;
+}
+
+.codem-fsb-panel fieldset {
+	min-inline-size: 0;
+	padding: 0;
+	border: 0;
+}
+
+.codem-fsb-panel fieldset > legend {
+	float: none;
+	margin: 0 0 10px;
+	padding: 0;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.codem-fsb-panel fieldset > label {
+	display: block;
+	margin: 0 0 10px;
+	line-height: 1.5;
+}
+
+.codem-fsb-panel fieldset > label:last-of-type {
+	margin-bottom: 0;
+}
+
+.codem-fsb-panel input[type="radio"],
+.codem-fsb-panel input[type="checkbox"] {
+	margin: 0 8px 0 0;
+	vertical-align: text-bottom;
+}
+
+.codem-fsb-panel > p > label input[type="checkbox"] {
+	margin: 0 8px 0 0;
+}
+
+.codem-fsb-panel .description,
+.codem-fsb-panel span.description {
+	display: block;
+	margin: 8px 0 0;
+	color: #646970;
+	line-height: 1.5;
+}
+
+.codem-fsb-panel .large-text,
+.codem-fsb-panel select[multiple] {
+	width: 100%;
+	max-width: 100%;
+}
+
+.codem-fsb-panel select[multiple] {
+	max-width: 440px;
+	margin-top: 8px;
+}
+
+.codem-fsb-panel [data-show-when] > p {
+	margin: 10px 0 0;
+}
+
+.codem-fsb-actions {
+	display: flex;
+	margin: 4px 0 28px;
+	gap: 8px;
+}
+
+.codem-fsb-actions .button {
+	margin: 0;
+}
+
+.codem-fsb-hex {
+	width: 7em;
+	margin-left: 8px;
+	font-family: Consolas, Monaco, monospace;
+}
+
+.codem-fsb-presets {
+	display: flex;
+	flex-wrap: wrap;
+	margin: 4px 0 18px;
+	gap: 12px 16px;
+}
+
+.codem-fsb-preset {
+	display: flex;
+	flex-direction: column;
+	width: 92px;
+	gap: 4px;
+	font-size: 12px;
+}
+
+.codem-fsb-preset__swatch {
+	display: block;
+	height: 42px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background-color: #1e3a5f;
+	background-size: 90px auto;
+}
+
+.codem-fsb-upload {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	margin: 4px 0 18px;
+	gap: 8px 12px;
+}
+
+.codem-fsb-upload img {
+	display: block;
+	flex-basis: 100%;
+	max-width: 240px;
+	height: auto;
+	margin-top: 4px;
+}
+
+.codem-fsb-preview-column {
+	position: sticky;
+	top: 46px;
+}
+
+.codem-fsb-preview-label {
+	margin: 18px 0 8px;
+	font-weight: 600;
+}
+
+.codem-fsb-preview-column .description {
+	margin-bottom: 4px;
+}
+
+.codem-fsb-bar--preview {
+	margin-bottom: 8px;
+}
+
+.codem-fsb-bar--preview.is-linked .codem-fsb-bar__message {
+	text-decoration: underline;
+}
+
+.codem-fsb-preview-country {
+	max-width: 760px;
+	margin-top: 24px;
+}
+
+.codem-fsb-preview-country select {
+	min-width: 280px;
+	margin-right: 8px;
+}
+
+.widefat th[scope="row"] {
+	font-weight: 400;
+	text-align: left;
+}
+
+@media (max-width: 960px) {
+	.codem-fsb-editor {
+		grid-template-columns: 1fr;
+	}
+
+	.codem-fsb-preview-column {
+		position: static;
+	}
+}
